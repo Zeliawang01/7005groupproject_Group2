@@ -1,6 +1,6 @@
 # 7005 Group Project: College Earnings Analysis
 
-This repository contains one Python pipeline combining the project’s data preparation and Member 2–4 analyses (RQ1–RQ3). The guide in `7005guide.docx` is the course specification; this README and `unified_analysis.py` are the deliverables for the requested GitHub source-code submission.
+This repository contains one Python pipeline combining the project’s data preparation and Member 2–4 analyses (RQ1–RQ3).
 
 ## Requirements
 
@@ -22,17 +22,12 @@ Place the original `us_college_earnings.csv` in the repository root. The CSV mus
 ```bash
 python 7005_Group2.py
 ```
-
 Or specify paths:
-
 ```bash
 python 7005_Group2.py --input path/to/us_college_earnings.csv --output-dir output
 ```
 
-The script cleans the data and writes the cleaned CSV, tables, and six core figures to `output/`. It does not include the source dataset; add it to the repository only if your group has permission to redistribute it.
-
 ## Outputs
-
 - `cleaned_us_college_earnings.csv`, `desc_stats.csv`, `missing_table.csv`
 - RQ1: `corr_matrix.csv`, `standardized_beta_rq1.csv`, `fig1_correlation_heatmap.png`, `fig2_binned_bar.png`
 - RQ2: `regression_table.csv`, `feature_importance.csv`, `fig3_feature_importance.png`, `fig4_hierarchical.png`
